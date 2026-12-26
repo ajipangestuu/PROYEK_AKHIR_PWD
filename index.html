@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ngawi Travel | Dolan Ra Ngawi!</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">🌴</span>
+                <span>Ngawi<span class="logo-highlight">Travel.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home">Home</a>
+                <a href="#destinasi">Destinasi</a>
+                <a href="#paket">Paket Wisata</a>
+                <a href="#about">Tentang Kami</a>
+                <a href="#paket" class="nav-button">Booking Sekarang ↗</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        📍 OFFICIAL TOURISM EXPERIENCE OF NGAWI
+                    </span>
+
+                    <h1>
+                        Ngawi Ora Mung
+                        <span>Mampir!</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Wisata, kuliner, dan petualangan seru di Ngawi.
+                        Daripada cuma lewat doang, mending sekalian
+                        healing bareng kita!
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#paket" class="btn-primary">
+                            Cari Paket Wisata →
+                        </a>
+
+                        <a href="#destinasi" class="btn-secondary">
+                            Jelajahi Destinasi
+                        </a>
+                    </div>
+
+                    <div class="hero-statistics">
+                        <div>
+                            <h3>4+</h3>
+                            <p>Destinasi Wisata</p>
+                        </div>
+
+                        <div>
+                            <h3>100%</h3>
+                            <p>Vibes Ngawi</p>
+                        </div>
+
+                        <div>
+                            <h3>∞</h3>
+                            <p>Kenangan Seru</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- HERO VISUAL -->
+                <div class="hero-visual">
+
+                    <div class="hero-image">
+                        <div class="image-placeholder">
+                            <span>🏞️</span>
+                            <p>Welcome to Ngawi!</p>
+                            <small>Tempat healing, bukan tempat overthinking.</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-top">
+                        <span>🔥</span>
+                        <div>
+                            <strong>Gas Dolan!</strong>
+                            <small>Ngawi is calling</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-bottom">
+                        <span>😂</span>
+                        <div>
+                            <strong>Reza Approved?</strong>
+                            <small>Wisata kok serius amat.</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-decoration">✦</div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- DESTINATION INTRO -->
+      <!-- DESTINATION CATALOG -->
+<section class="destination-section" id="destinasi">
+
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+        <div class="section-heading">
+
+            <span class="section-label">EXPLORE NGAWI</span>
+
+            <h2>
+                Ngawi Punya Cerita,<br>
+                <span>Lu Punya Waktu?</span>
+            </h2>
+
+            <p>
+                Temukan destinasi favoritmu.
+                Dari wisata sejarah sampai alam yang bikin betah.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH DESTINATION -->
+        <div class="destination-search">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                id="searchDestination"
+                placeholder="Cari tempat wisata... contoh: Jamus"
+            >
+
+        </div>
+
+
+        <!-- CATEGORY FILTER -->
+        <div class="destination-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                Semua Wisata
+            </button>
+
+            <button class="filter-btn" data-filter="alam">
+                🌿 Wisata Alam
+            </button>
+
+            <button class="filter-btn" data-filter="sejarah">
+                🏛️ Sejarah
+            </button>
+
+            <button class="filter-btn" data-filter="edukasi">
+                📚 Edukasi
+            </button>
+
+        </div>
+
+
+        <!-- DESTINATION CARDS -->
+        <div class="destination-grid" id="destinationGrid">
+
+
+            <!-- DESTINATION 1 -->
+            <article class="destination-card"
+                data-category="sejarah">
+
+                <div class="destination-image">
+
+                    <img
+                        src="assets/images/benteng.jpg"
+                        alt="Benteng Van den Bosch Ngawi"
+                    >
+
+                    <span class="destination-category">
+                        🏛️ Sejarah
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-location">
+                        📍 Pelem, Ngawi
+                    </span>
+
+                    <h3>Benteng Van den Bosch</h3>
+
+                    <p>
+                        Menelusuri bangunan bersejarah peninggalan
+                        kolonial Belanda yang dikenal sebagai
+                        Benteng Pendem.
+                    </p>
+
+                    <button
+                        class="detail-button"
+                        data-title="Benteng Van den Bosch"
+                        data-location="Pelem, Kecamatan Ngawi"
+                        data-category="Wisata Sejarah"
+                        data-description="Benteng Van den Bosch atau Benteng Pendem merupakan peninggalan kolonial Belanda yang menjadi salah satu ikon wisata sejarah Kabupaten Ngawi. Cocok untuk mengenal sejarah lokal dan menikmati arsitektur bangunan bersejarah.">
+
+                        Lihat Detail →
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESTINATION 2 -->
+            <article class="destination-card"
+                data-category="alam">
+
+                <div class="destination-image">
+
+                    <img
+                        src="assets/images/jamus.jpg"
+                        alt="Kebun Teh Jamus Ngawi"
+                    >
+
+                    <span class="destination-category">
+                        🌿 Wisata Alam
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-location">
+                        📍 Girikerto, Sine
+                    </span>
+
+                    <h3>Kebun Teh Jamus</h3>
+
+                    <p>
+                        Hamparan perkebunan teh di lereng Gunung Lawu
+                        dengan suasana hijau dan udara pegunungan
+                        yang menyegarkan.
+                    </p>
+
+                    <button
+                        class="detail-button"
+                        data-title="Kebun Teh Jamus"
+                        data-location="Girikerto, Kecamatan Sine"
+                        data-category="Wisata Alam"
+                        data-description="Kebun Teh Jamus merupakan destinasi agrowisata di lereng Gunung Lawu. Pengunjung dapat menikmati hamparan perkebunan teh, pemandangan perbukitan, dan suasana alam yang sejuk.">
+
+                        Lihat Detail →
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESTINATION 3 -->
+            <article class="destination-card"
+                data-category="alam">
+
+                <div class="destination-image">
+
+                    <img
+                        src="assets/images/srambang.jpg"
+                        alt="Srambang Park Ngawi"
+                    >
+
+                    <span class="destination-category">
+                        🌳 Wisata Alam
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-location">
+                        📍 Jogorogo, Ngawi
+                    </span>
+
+                    <h3>Srambang Park</h3>
+
+                    <p>
+                        Wisata alam dengan suasana hutan pinus,
+                        taman bunga, dan air terjun yang menjadi
+                        daya tarik utamanya.
+                    </p>
+
+                    <button
+                        class="detail-button"
+                        data-title="Srambang Park"
+                        data-location="Desa Girimulyo, Kecamatan Jogorogo"
+                        data-category="Wisata Alam"
+                        data-description="Srambang Park merupakan kawasan wisata alam di Kecamatan Jogorogo yang menawarkan suasana hutan pinus, taman, dan air terjun. Cocok untuk menikmati alam dan berfoto bersama keluarga atau teman.">
+
+                        Lihat Detail →
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESTINATION 4 -->
+            <article class="destination-card"
+                data-category="edukasi">
+
+                <div class="destination-image">
+
+                    <img
+                        src="assets/images/trinil.jpg"
+                        alt="Museum Trinil Ngawi"
+                    >
+
+                    <span class="destination-category">
+                        📚 Edukasi
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-location">
+                        📍 Kawu, Kedunggalar
+                    </span>
+
+                    <h3>Museum Trinil</h3>
+
+                    <p>
+                        Mengenal koleksi fosil manusia purba
+                        dan hewan purba yang menyimpan cerita
+                        penting tentang masa prasejarah.
+                    </p>
+
+                    <button
+                        class="detail-button"
+                        data-title="Museum Trinil"
+                        data-location="Desa Kawu, Kecamatan Kedunggalar"
+                        data-category="Wisata Edukasi"
+                        data-description="Museum Trinil merupakan museum khusus yang menyimpan koleksi fosil manusia purba dan hewan purba. Destinasi ini cocok untuk wisata edukasi, terutama bagi pengunjung yang tertarik dengan sejarah prasejarah.">
+
+                        Lihat Detail →
+                    </button>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- EMPTY SEARCH RESULT -->
+        <div class="empty-result" id="emptyResult">
+
+            <span>😵</span>
+
+            <h3>Waduh, Wisatanya Gak Ketemu!</h3>
+
+            <p>
+                Coba kata kunci lain, rek. Jangan nyari mantan.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DESTINATION DETAIL MODAL -->
+<div class="destination-modal" id="destinationModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="closeModal">
+            ✕
+        </button>
+
+        <span class="section-label" id="modalCategory">
+            WISATA NGAWI
+        </span>
+
+        <h2 id="modalTitle">Nama Destinasi</h2>
+
+        <p class="modal-location" id="modalLocation">
+            📍 Lokasi destinasi
+        </p>
+
+        <p class="modal-description" id="modalDescription">
+            Deskripsi destinasi wisata.
+        </p>
+
+        <button class="modal-button" id="modalCloseButton">
+            Siap, Gas Dolan!
+        </button>
+
+    </div>
+
+</div>
+
+      <!-- =========================
+     PACKAGE MANAGEMENT
+========================= -->
+
+<section class="package-intro" id="paket">
+
+    <div class="container">
+
+        <!-- HEADING -->
+        <div class="section-heading">
+
+            <span class="section-label">OUR TOUR PACKAGES</span>
+
+            <h2>
+                Pilih Paketnya,<br>
+                <span>Jangan Pilih Mantan!</span>
+            </h2>
+
+            <p>
+                Mau wisata sejarah, menikmati alam, atau menjelajahi
+                semuanya? Pilih petualanganmu, rek!
+            </p>
+
+        </div>
+
+
+        <!-- PACKAGE FILTER -->
+        <div class="package-filters">
+
+            <button class="package-filter active" data-duration="all">
+                Semua Paket
+            </button>
+
+            <button class="package-filter" data-duration="1">
+                One Day Trip
+            </button>
+
+            <button class="package-filter" data-duration="2">
+                2 Days 1 Night
+            </button>
+
+        </div>
+
+
+        <!-- PACKAGE LIST -->
+        <div class="package-grid" id="packageGrid">
+
+            <!-- Data paket akan ditampilkan oleh JavaScript -->
+
+        </div>
+
+
+        <!-- EMPTY RESULT -->
+        <div class="package-empty" id="packageEmpty">
+
+            <span>😵</span>
+
+            <h3>Paketnya Belum Tersedia!</h3>
+
+            <p>
+                Coba pilih kategori perjalanan lainnya, rek.
+            </p>
+
+        </div>
+
+
+        <!-- PACKAGE NOTE -->
+        <p class="package-note">
+            *Harga merupakan simulasi untuk demonstrasi website.
+            Detail fasilitas dan biaya aktual dapat berbeda.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PACKAGE DETAIL MODAL
+========================= -->
+
+<div class="package-modal" id="packageModal">
+
+    <div class="package-modal-content">
+
+        <button class="package-modal-close" id="closePackageModal">
+            ✕
+        </button>
+
+        <span class="section-label" id="detailPackageCategory">
+            TOUR PACKAGE
+        </span>
+
+        <h2 id="detailPackageName">
+            Nama Paket
+        </h2>
+
+        <p class="package-modal-description" id="detailPackageDescription">
+            Deskripsi paket wisata.
+        </p>
+
+
+        <!-- PACKAGE INFORMATION -->
+        <div class="package-modal-info">
+
+            <div>
+                <span>🕒</span>
+                <strong id="detailPackageDuration">1 Hari</strong>
+                <small>Durasi</small>
+            </div>
+
+            <div>
+                <span>👥</span>
+                <strong id="detailPackageCapacity">2-10 Orang</strong>
+                <small>Kapasitas simulasi</small>
+            </div>
+
+        </div>
+
+
+        <!-- DESTINATION LIST -->
+        <div class="package-modal-section">
+
+            <h3>📍 Destinasi Wisata</h3>
+
+            <ul id="detailPackageDestinations"></ul>
+
+        </div>
+
+
+        <!-- ITINERARY -->
+        <div class="package-modal-section">
+
+            <h3>🗓️ Itinerary Perjalanan</h3>
+
+            <div id="detailPackageItinerary"></div>
+
+        </div>
+
+
+        <!-- FACILITIES -->
+        <div class="package-modal-section">
+
+            <h3>🎒 Fasilitas Paket</h3>
+
+            <ul id="detailPackageFacilities"></ul>
+
+        </div>
+
+
+        <!-- PRICE -->
+        <div class="package-modal-price">
+
+            <div>
+                <small>Harga simulasi per orang</small>
+                <h2 id="detailPackagePrice">Rp149.000</h2>
+            </div>
+
+            <button id="selectPackageButton">
+                Pilih Paket →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- BOOKING SECTION -->
+<section class="booking-section" id="booking">
+    <div class="booking-container">
+
+        <div class="booking-heading">
+            <span class="section-label">LET'S GO TO NGAWI</span>
+            <h2>Amankan Perjalananmu!</h2>
+            <p>
+                Isi data di bawah ini. Jangan sampai rencana liburan
+                cuma jadi wacana.
+            </p>
+        </div>
+
+        <div class="booking-layout">
+
+            <!-- BOOKING FORM -->
+            <form id="bookingForm" class="booking-form">
+
+                <h3>Data Pemesan</h3>
+
+                <div class="form-group">
+                    <label for="bookingPackage">Paket Wisata</label>
+                    <input
+                        type="text"
+                        id="bookingPackage"
+                        placeholder="Pilih paket wisata terlebih dahulu"
+                        readonly
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerName">Nama Lengkap</label>
+                        <input
+                            type="text"
+                            id="customerName"
+                            placeholder="Nama sesuai identitas"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerEmail">Email</label>
+                        <input
+                            type="email"
+                            id="customerEmail"
+                            placeholder="contoh@email.com"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerPhone">Nomor WhatsApp</label>
+                        <input
+                            type="tel"
+                            id="customerPhone"
+                            placeholder="08xxxxxxxxxx"
+                            pattern="[0-9]{10,15}"
+                            title="Masukkan nomor WhatsApp 10 sampai 15 digit"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="departureDate">Tanggal Keberangkatan</label>
+                        <input
+                            type="date"
+                            id="departureDate"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="participants">Jumlah Peserta</label>
+                    <input
+                        type="number"
+                        id="participants"
+                        min="2"
+                        max="10"
+                        value="2"
+                        required
+                    >
+                    <small>Jumlah peserta minimal 2 dan maksimal 10 orang.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingNotes">Catatan Tambahan</label>
+                    <textarea
+                        id="bookingNotes"
+                        rows="4"
+                        placeholder="Ada permintaan khusus? Tulis di sini..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="booking-submit">
+                    Kirim Booking
+                </button>
+
+                <p class="booking-disclaimer">
+                    *Booking ini masih berupa simulasi dan belum menjadi
+                    reservasi resmi.
+                </p>
+
+            </form>
+
+            <!-- BOOKING INFORMATION -->
+            <div class="booking-info">
+                <div class="booking-info-icon">🧳</div>
+
+                <h3>Kenapa NgawiTravel?</h3>
+
+                <div class="booking-benefit">
+                    <span>01</span>
+                    <div>
+                        <h4>Paket Terencana</h4>
+                        <p>Destinasi dan jadwal perjalanan sudah disiapkan.</p>
+                    </div>
+                </div>
+
+                <div class="booking-benefit">
+                    <span>02</span>
+                    <div>
+                        <h4>Perjalanan Lebih Praktis</h4>
+                        <p>Nikmati perjalanan tanpa ribet mengatur semuanya sendiri.</p>
+                    </div>
+                </div>
+
+                <div class="booking-benefit">
+                    <span>03</span>
+                    <div>
+                        <h4>Kenangan Anti Wacana</h4>
+                        <p>Karena liburan tidak cukup hanya direncanakan.</p>
+                    </div>
+                </div>
+
+                <div class="booking-quote">
+                    "Jangan cuma lihat-lihat, rek. Gas berangkat!"
+                </div>
+            </div>
+
+        </div>
+
+
+<!-- CHECKOUT SECTION -->
+<section id="checkoutSection" class="checkout-section">
+
+    <div class="checkout-container">
+
+        <div class="checkout-heading">
+            <span class="section-label">ORDER SUMMARY</span>
+            <h2>Checkout Perjalananmu</h2>
+            <p>Periksa kembali pesanan sebelum konfirmasi.</p>
+        </div>
+
+        <div class="checkout-layout">
+
+            <!-- ORDER SUMMARY -->
+            <div class="checkout-card">
+
+                <h3>Ringkasan Pesanan</h3>
+
+                <div class="checkout-package">
+                    <div>
+                        <span class="checkout-label">Paket Wisata</span>
+                        <h4 id="checkoutPackageName">-</h4>
+                    </div>
+
+                    <span id="checkoutPackageDuration" class="checkout-duration">-</span>
+                </div>
+
+                <div class="checkout-detail">
+                    <span>Nama Pemesan</span>
+                    <strong id="checkoutCustomerName">-</strong>
+                </div>
+
+                <div class="checkout-detail">
+                    <span>Email</span>
+                    <strong id="checkoutCustomerEmail">-</strong>
+                </div>
+
+                <div class="checkout-detail">
+                    <span>WhatsApp</span>
+                    <strong id="checkoutCustomerPhone">-</strong>
+                </div>
+
+                <div class="checkout-detail">
+                    <span>Tanggal Keberangkatan</span>
+                    <strong id="checkoutDepartureDate">-</strong>
+                </div>
+
+                <div class="checkout-detail">
+                    <span>Jumlah Peserta</span>
+                    <strong id="checkoutParticipants">-</strong>
+                </div>
+
+                <div class="checkout-detail">
+                    <span>Harga per Orang</span>
+                    <strong id="checkoutPrice">-</strong>
+                </div>
+
+                <div class="checkout-total">
+                    <span>Total Pembayaran</span>
+                    <strong id="checkoutTotal">Rp0</strong>
+                </div>
+
+            </div>
+
+            <!-- PAYMENT -->
+            <div class="checkout-card payment-card">
+
+                <h3>Metode Pembayaran</h3>
+
+                <p class="payment-description">
+                    Pilih metode pembayaran simulasi.
+                </p>
+
+                <div class="payment-option">
+                    <label>
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Transfer Bank"
+                            checked
+                        >
+                        <span>Transfer Bank</span>
+                    </label>
+                </div>
+
+                <div class="payment-option">
+                    <label>
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="E-Wallet"
+                        >
+                        <span>E-Wallet</span>
+                    </label>
+                </div>
+
+                <div class="payment-option">
+                    <label>
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="QRIS"
+                        >
+                        <span>QRIS</span>
+                    </label>
+                </div>
+
+                <div class="payment-notice">
+                    <strong>Informasi</strong>
+                    <p>
+                        Website ini belum terhubung dengan sistem pembayaran.
+                        Tidak ada uang yang akan ditransfer.
+                    </p>
+                </div>
+
+                <button id="confirmPaymentButton" class="checkout-button">
+                    Konfirmasi Pembayaran
+                </button>
+
+                <button id="cancelCheckoutButton" class="checkout-cancel">
+                    Batalkan Checkout
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CHECKOUT SUCCESS -->
+        <div id="checkoutSuccess" class="checkout-success">
+
+            <div class="checkout-success-icon">✓</div>
+
+            <h3>Pesanan Berhasil Dikonfirmasi!</h3>
+
+            <p id="checkoutSuccessMessage"></p>
+
+            <div class="checkout-receipt">
+                <div>
+                    <span>ID Booking</span>
+                    <strong id="receiptBookingId">-</strong>
+                </div>
+
+                <div>
+                    <span>Metode Pembayaran</span>
+                    <strong id="receiptPaymentMethod">-</strong>
+                </div>
+
+                <div>
+                    <span>Total Pesanan</span>
+                    <strong id="receiptTotal">-</strong>
+                </div>
+
+                <div>
+                    <span>Status</span>
+                    <strong id="receiptStatus">-</strong>
+                </div>
+            </div>
+
+            <p class="receipt-note">
+                Ini merupakan bukti konfirmasi simulasi, bukan bukti pembayaran resmi.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INVOICE & E-TICKET SECTION -->
+<section id="invoiceSection" class="invoice-section">
+
+    <div class="invoice-container">
+
+        <div class="invoice-heading">
+            <span class="section-label">YOUR TRAVEL DOCUMENT</span>
+            <h2>Invoice & E-Ticket</h2>
+            <p>Dokumen perjalanan digital NgawiTravel.</p>
+        </div>
+
+        <!-- INVOICE -->
+        <div class="invoice-card">
+
+            <div class="invoice-top">
+                <div>
+                    <h2>NgawiTravel.</h2>
+                    <p>Ngawi Ora Mung Mampir!</p>
+                </div>
+
+                <div class="invoice-title">
+                    <h2>INVOICE</h2>
+                    <span id="invoiceNumber">-</span>
+                </div>
+            </div>
+
+            <div class="invoice-divider"></div>
+
+            <div class="invoice-meta">
+                <div>
+                    <span>Tanggal Invoice</span>
+                    <strong id="invoiceDate">-</strong>
+                </div>
+
+                <div>
+                    <span>ID Booking</span>
+                    <strong id="invoiceBookingId">-</strong>
+                </div>
+
+                <div>
+                    <span>Status</span>
+                    <strong id="invoiceStatus">-</strong>
+                </div>
+            </div>
+
+            <div class="invoice-customer">
+                <h3>Informasi Pemesan</h3>
+
+                <div class="invoice-info-row">
+                    <span>Nama</span>
+                    <strong id="invoiceCustomerName">-</strong>
+                </div>
+
+                <div class="invoice-info-row">
+                    <span>Email</span>
+                    <strong id="invoiceCustomerEmail">-</strong>
+                </div>
+
+                <div class="invoice-info-row">
+                    <span>WhatsApp</span>
+                    <strong id="invoiceCustomerPhone">-</strong>
+                </div>
+            </div>
+
+            <div class="invoice-order">
+                <h3>Detail Pesanan</h3>
+
+                <div class="invoice-table">
+                    <div class="invoice-table-header">
+                        <span>Paket Wisata</span>
+                        <span>Jumlah</span>
+                        <span>Harga</span>
+                        <span>Subtotal</span>
+                    </div>
+
+                    <div class="invoice-table-body">
+                        <strong id="invoicePackageName">-</strong>
+                        <span id="invoiceParticipants">-</span>
+                        <span id="invoicePrice">-</span>
+                        <strong id="invoiceSubtotal">-</strong>
+                    </div>
+                </div>
+
+                <div class="invoice-total">
+                    <span>Total Pembayaran</span>
+                    <strong id="invoiceTotal">-</strong>
+                </div>
+            </div>
+
+            <div class="invoice-payment">
+                <div>
+                    <span>Metode Pembayaran</span>
+                    <strong id="invoicePaymentMethod">-</strong>
+                </div>
+
+                <div>
+                    <span>Status Transaksi</span>
+                    <strong>Konfirmasi Simulasi Berhasil</strong>
+                </div>
+            </div>
+
+            <div class="invoice-footer">
+                <p>Terima kasih telah memilih NgawiTravel.</p>
+                <small>
+                    Dokumen ini merupakan invoice simulasi, bukan faktur pajak
+                    atau bukti pembayaran resmi.
+                </small>
+            </div>
+
+        </div>
+
+        <!-- E-TICKET -->
+        <div class="ticket-card">
+
+            <div class="ticket-header">
+                <div>
+                    <span>E-TICKET</span>
+                    <h2>Travel Pass</h2>
+                </div>
+
+                <div class="ticket-logo">NT.</div>
+            </div>
+
+            <div class="ticket-destination">
+                <span>YOUR DESTINATION</span>
+                <h2>NGawi, Jawa Timur</h2>
+                <p>Explore the Beauty of Ngawi</p>
+            </div>
+
+            <div class="ticket-details">
+
+                <div>
+                    <span>Nama Penumpang</span>
+                    <strong id="ticketCustomerName">-</strong>
+                </div>
+
+                <div>
+                    <span>Paket Wisata</span>
+                    <strong id="ticketPackageName">-</strong>
+                </div>
+
+                <div>
+                    <span>Tanggal Keberangkatan</span>
+                    <strong id="ticketDepartureDate">-</strong>
+                </div>
+
+                <div>
+                    <span>Jumlah Peserta</span>
+                    <strong id="ticketParticipants">-</strong>
+                </div>
+
+                <div>
+                    <span>Kode Booking</span>
+                    <strong id="ticketBookingId">-</strong>
+                </div>
+
+                <div>
+                    <span>Status Tiket</span>
+                    <strong>Terbit - Simulasi</strong>
+                </div>
+
+            </div>
+
+            <div class="ticket-note">
+                <strong>Informasi Perjalanan</strong>
+                <p>
+                    Simpan e-ticket ini sebagai referensi pesanan.
+                    Tiket ini belum berlaku untuk perjalanan nyata.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="invoice-actions">
+            <button id="printInvoiceButton" class="invoice-print-button">
+                Cetak Invoice & E-Ticket
+            </button>
+        </div>
+
+    </div>
+
+</section>
+<!-- END INVOICE & E-TICKET -->
+
+<!-- END CHECKOUT SECTION -->
+
+
+<!-- END BOOKING SECTION -->
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div class="container about-container">
+
+                <div>
+                    <span class="section-label">ABOUT NGAWI TRAVEL</span>
+
+                    <h2>
+                        Dolan Ora Kudu<br>
+                        <span>Mahal!</span>
+                    </h2>
+                </div>
+
+                <p>
+                    Ngawi Travel adalah platform simulasi pemesanan
+                    paket wisata yang memperkenalkan berbagai destinasi
+                    menarik di Kabupaten Ngawi dengan pengalaman
+                    digital yang sederhana, menyenangkan, dan mudah digunakan.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <a href="#" class="logo footer-logo">
+                🌴 Ngawi<span class="logo-highlight">Travel.</span>
+            </a>
+
+            <p>
+                © <span id="currentYear"></span> Ngawi Travel.
+                Made with ❤️ and a little Ngawi humor.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
